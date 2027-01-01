@@ -201,4 +201,5 @@ A few directions this framework could be taken further:
 
 **Title:** Speech-to-Code Generation for Collaborative Robots  
 **Author:** Sandy Meister  
-**Programme:** Master in Robotics and Automation, University West
+**Programme:** Master in Robotics and Automation, University West  
+**Full record:** [DiVA portal](https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A2098518)
