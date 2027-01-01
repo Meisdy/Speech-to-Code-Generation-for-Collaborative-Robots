@@ -203,3 +203,5 @@ A few directions this framework could be taken further:
 **Author:** Sandy Meister  
 **Programme:** Master in Robotics and Automation, University West  
 **Full record:** [DiVA portal](https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A2098518)
+
+**Note:** The thesis states that the evaluation audio recordings are available in this repository. They have been removed for privacy reasons and are available from the author on request. Logs and parsed JSON files remain in `Testing/Evaluation/`.
